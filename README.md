@@ -10,6 +10,7 @@ ACEAX Compat mod for all JCA content, no matter which mod is loaded. Uses soft d
 - [JCA - M16A4](https://steamcommunity.com/sharedfiles/filedetails/?id=3343727154)
 - [JCA - SCAR](https://steamcommunity.com/sharedfiles/filedetails/?id=3766052768)
 - [JCA - MP5A5](https://steamcommunity.com/sharedfiles/filedetails/?id=3302425224)
+- [JCA - MP7A2](https://steamcommunity.com/sharedfiles/filedetails/?id=3798659916)
 - [JCA - UMP45](https://steamcommunity.com/sharedfiles/filedetails/?id=3397288027)
 - [JCA - M115A3](https://steamcommunity.com/sharedfiles/filedetails/?id=3148699851)
 - [JCA - M107A1](https://steamcommunity.com/sharedfiles/filedetails/?id=3559739995)
@@ -37,6 +38,8 @@ ACEAX Compat mod for all JCA content, no matter which mod is loaded. Uses soft d
 - [JCA - Shemagh](https://steamcommunity.com/sharedfiles/filedetails/?id=3590944304)
 - [JCA - Soft Headwear Remake Project](https://steamcommunity.com/sharedfiles/filedetails/?id=3748595657)
 - [JCA - Pilot Helmet Remake Project](https://steamcommunity.com/sharedfiles/filedetails/?id=3822651960)
+- [JCA - Tactical Goggles](https://steamcommunity.com/sharedfiles/filedetails/?id=3805919705)
+- [Tactical Suit](https://steamcommunity.com/sharedfiles/filedetails/?id=3808428518)
 ----
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3501412586)
 
