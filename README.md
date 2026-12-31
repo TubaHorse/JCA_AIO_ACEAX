@@ -5,6 +5,7 @@ ACEAX Compat mod for all JCA content, no matter which mod is loaded. Uses soft d
 ### Weapons
 - [JCA - Infantry Arsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=3333302397)
 - [JCA - Gen 4 Weapon Family](https://steamcommunity.com/sharedfiles/filedetails/?id=3149544080)
+- [JCA - HK416](https://steamcommunity.com/sharedfiles/filedetails/?id=3867488265)
 - [JCA - HK433](https://steamcommunity.com/sharedfiles/filedetails/?id=3593321509)
 - [JCA - HK437](https://steamcommunity.com/sharedfiles/filedetails/?id=3625840163)
 - [JCA - M16A4](https://steamcommunity.com/sharedfiles/filedetails/?id=3343727154)
