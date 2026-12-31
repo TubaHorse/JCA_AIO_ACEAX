@@ -13,17 +13,18 @@ class CfgPatches
 
 class XtdGearModels
 {
+    class JCA_colorBase;
     class CfgWeapons
     {
-        class JCA_colorBase;
-        #import "hk416Models.hpp"
+        #include "hk416Models.hpp"
     };
 };
 
 class XtdGearInfos
 {
+    class JCA_colorBase;
     class CfgWeapons
     {
-        #import "hk416Infos.hpp"
+        #include "hk416Infos.hpp"
     };
 };
