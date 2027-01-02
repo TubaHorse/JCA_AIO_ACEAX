@@ -118,3 +118,15 @@ class JCA_MRCS_aceax
 	options[]={"camo"};
 	class camo: JCA_colorBase{};
 };
+
+class JCA_CCS_aceax {
+	label="CCS";
+	options[]={"camo"};
+	class camo: JCA_colorBase{};
+};
+
+class JCA_MRBS_aceax {
+	label="MRBS";
+	options[]={"camo"};
+	class camo: JCA_colorBase{};
+};
