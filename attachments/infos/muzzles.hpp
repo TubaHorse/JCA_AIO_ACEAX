@@ -162,3 +162,16 @@ class JCA_muzzle_snds_MP5_sand: JCA_muzzle_snds_MP5_black
 {
 	camo="SND";
 };
+
+
+// 7.62 mm Enhanced Suppressor
+class JCA_muzzle_snds_762_Enhanced_Black {
+	model="muzzle_762_enhanced_aceax";
+	camo="BLK";
+};
+class JCA_muzzle_snds_762_Enhanced_Olive: JCA_muzzle_snds_762_Enhanced_Black {
+	camo="OLI";
+};
+class JCA_muzzle_snds_762_Enhanced_Sand: JCA_muzzle_snds_762_Enhanced_Black {
+	camo="SND";
+};

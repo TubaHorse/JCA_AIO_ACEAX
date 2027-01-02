@@ -64,3 +64,9 @@ class muzzle_MP5_aceax
 	options[]={"camo"};
 	class camo: JCA_colorBase{};
 };
+
+class muzzle_762_enhanced_aceax {
+	label="Enhanced Sound Suppressor (7.62 mm)";
+	options[]={"camo"};
+	class camo: JCA_colorBase{};
+};

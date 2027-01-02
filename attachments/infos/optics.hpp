@@ -272,3 +272,30 @@ class JCA_optic_MRCS_sand: JCA_optic_MRCS_black
 {
 	camo="SND";
 };
+
+// ccs
+class JCA_optic_CCS_black {
+	model="JCA_CCS_aceax";
+	camo="BLK";
+};
+class JCA_optic_CCS_olive: JCA_optic_CCS_black
+{
+	camo="OLI";
+};
+class JCA_optic_CCS_sand: JCA_optic_CCS_black
+{
+	camo="SND";
+};
+
+class JCA_optic_MRBS_black {
+	model="JCA_MRBS_aceax";
+	camo="BLK";
+};
+class JCA_optic_MRBS_olive: JCA_optic_MRBS_black
+{
+	camo="OLI";
+};
+class JCA_optic_MRBS_sand: JCA_optic_MRBS_black
+{
+	camo="SND";
+};

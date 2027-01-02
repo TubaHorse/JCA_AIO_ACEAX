@@ -408,3 +408,6 @@ FodyWeavers.xsd
 # Arma Dev build path
 build/
 E22/FDF/BACKUPrunViddaLib.bat
+
+#BIKey
+*.biprivatekey
